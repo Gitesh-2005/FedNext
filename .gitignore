@@ -56,7 +56,7 @@ Thumbs.db
 # Generated data and artifacts
 data/raw/
 data/federation/
-models/
+/models/
 reports/
 logs/
 
